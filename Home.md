@@ -3,7 +3,7 @@ Welcome to the IoTMaker-school wiki!
 # Objectives
 * teach programming for IoT
 * focus on ESP8266 and ESP32 
-* * [ESP8266](https://en.wikipedia.org/wiki/ESP8266)
+** [ESP8266](https://en.wikipedia.org/wiki/ESP8266)
 * * [ESP32](https://en.wikipedia.org/wiki/ESP32)
 
 # Requirements
