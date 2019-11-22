@@ -6,7 +6,8 @@ Welcome to the IoTMaker-school wiki!
 * * [ESP8266](https://en.wikipedia.org/wiki/ESP8266)
 * * [ESP32](https://en.wikipedia.org/wiki/ESP32)
 * Sessions
-* * Session 1, 
+* * Session 1, introduction, environment setup, remote temp and humidity sensor
+* * Session 2, to be defined
 
 # Requirements
 * laptop with WiFi
@@ -21,6 +22,8 @@ Welcome to the IoTMaker-school wiki!
 * weekly 2h meeting at school, proposal Friday 19-21h
 * max 10 students
 * Jan 2019 - Jun 2019
+* preparation and self-training prior to the sessions
+* material for each student: computer, ESP8266/ESP32 and assorted materials 
 * Note: experts may join the club too
 
 # Support
