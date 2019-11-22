@@ -5,6 +5,8 @@ Welcome to the IoTMaker-school wiki!
 * focus on ESP8266 and ESP32 
 * * [ESP8266](https://en.wikipedia.org/wiki/ESP8266)
 * * [ESP32](https://en.wikipedia.org/wiki/ESP32)
+* Sessions
+* * Session 1, 
 
 # Requirements
 * laptop with WiFi
@@ -18,6 +20,7 @@ Welcome to the IoTMaker-school wiki!
 # Rules and MoO
 * weekly 2h meeting at school, proposal Friday 19-21h
 * max 10 students
+* Jan 2019 - Jun 2019
 * Note: experts may join the club too
 
 # Support
