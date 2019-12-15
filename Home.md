@@ -7,7 +7,7 @@ Welcome to the IoTMaker-school wiki!
 * * [ESP32](https://en.wikipedia.org/wiki/ESP32)
 * Sessions
 * * Session 1, introduction, environment setup, remote temp and humidity sensor
-* * Session 2, to be defined
+* * Session 2, MQTT and display data of the sensor
 
 # Requirements
 * laptop with WiFi
@@ -26,7 +26,7 @@ Welcome to the IoTMaker-school wiki!
 * material for each student: computer, ESP8266/ESP32 and assorted materials 
 * Note: experts may join the club too
 
-# Support
+# Support info
 * [Movimento Maker Portugal](https://forum.movimentomaker.pt/)
 * [Maker Kit programming course](https://forum.movimentomaker.pt/t/curso-de-programacao-com-kit-movimento-maker/1051?fbclid=IwAR1xxaaJSPJnm1rjzJTdAZid25gYsszON29noHGkyEcbwGYrJDzvpAuDZ94)
 * * [Video 1](https://www.youtube.com/watch?v=X3pbOEbLEu0&fbclid=IwAR0sxJeFwCyFY-nIKQxT9a9RdyuwKSIWJ3TxSQ4N-PvkAQxC4EKM_ZgRBlk&t=627s)
