@@ -6,8 +6,9 @@ Welcome to the IoTMaker-school wiki!
 * * [ESP8266](https://en.wikipedia.org/wiki/ESP8266)
 * * [ESP32](https://en.wikipedia.org/wiki/ESP32)
 * Sessions
-* * Session 1, introduction, environment setup, remote temp and humidity sensor
-* * Session 2, MQTT and display data of the sensor
+Session 1, introduction, environment setup, read temp and humidity
+Session 2, introduction to MQTT and remote reading temp and humidity
+Session 3, display data of the remote sensor, and create actions
 
 # Requirements
 * laptop with WiFi
