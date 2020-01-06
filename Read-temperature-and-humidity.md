@@ -11,4 +11,4 @@ https://randomnerdtutorials.com/complete-guide-for-dht11dht22-humidity-and-tempe
 To read from the DHT sensor, we’ll use the DHT library from Adafruit. To use this library you also need to install the Adafruit Unified Sensor library. 
 
 ## Code
-Proposed code at **Hum_Temp_local.ino**
+Proposed code at **Hum_Temp_local.ino**https://github.com/ruimmpires/IoTMaker-school/blob/master/Hum_Temp_local.ino
