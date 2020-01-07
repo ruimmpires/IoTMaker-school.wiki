@@ -16,3 +16,5 @@ Proposed code at **Hum_Temp_local.ino**
 https://github.com/ruimmpires/IoTMaker-school/blob/master/Hum_Temp_local.ino
 The data will be made available in the Serial Monitor 
 ![](https://github.com/ruimmpires/IoTMaker-school/blob/master/SerialMonitor.png)
+
+## Next step is to upload to a MQTT Broker
