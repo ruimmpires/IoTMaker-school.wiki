@@ -14,4 +14,5 @@ To read from the DHT sensor, we’ll use the DHT library from Adafruit. To use t
 ## Code
 Proposed code at **Hum_Temp_local.ino**
 https://github.com/ruimmpires/IoTMaker-school/blob/master/Hum_Temp_local.ino
-The data will be made available in the Serial Monitor https://github.com/ruimmpires/IoTMaker-school/blob/master/SerialMonitor.png
+The data will be made available in the Serial Monitor 
+![](https://github.com/ruimmpires/IoTMaker-school/blob/master/SerialMonitor.png)
