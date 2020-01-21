@@ -31,5 +31,5 @@ Some ideas
 * via the serial monitor, as before
 * via the mqttbroker, login to it, and subscribe: mosquitto_sub -v -t home/humtemp/1/
 * install a MQTT client such as the free MQTT dash and configure accordingly
-![](https://github.com/ruimmpires/IoTMaker-school/blob/master/mqtt1.png)
+![](https://github.com/ruimmpires/IoTMaker-school/blob/master/data_mqtt_serial.png)
 ![](https://github.com/ruimmpires/IoTMaker-school/blob/master/Screenshot_20200121-230139.png)
