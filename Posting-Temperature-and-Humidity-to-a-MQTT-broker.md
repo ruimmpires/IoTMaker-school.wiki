@@ -26,6 +26,7 @@ Some ideas
 * https://community.particle.io/t/publishing-a-value-to-mosquitto/27725/9
 * https://github.com/martin-ger/esp_mqtt
 * https://iotdesignpro.com/projects/how-to-connect-esp32-mqtt-broker
+
 My implementation
 * https://github.com/ruimmpires/IoTMaker-school/blob/master/Hum_Temp_mqtt.ino
 
