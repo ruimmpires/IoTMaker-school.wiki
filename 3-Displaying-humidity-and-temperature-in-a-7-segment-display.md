@@ -18,3 +18,10 @@ https://www.engineersgarage.com/esp8266/7-segment-with-nodemcu-esp8266-wifi-cont
 http://osoyoo.com/2017/05/21/nodemcu-lesson-14-4-digit-7-segment-led-display-mqtt/
 http://www.esp8266learning.com/tm1637-7-segment-display-example.php
 https://yoursunny.com/t/2018/HTU21D-TM1637/
+
+## How I did it
+https://github.com/ruimmpires/IoTMaker-school/blob/master/Hum_Temp_Display_v1.ino
+The number of connections is also error-prone, but the biggest hurdle is that the pin D8 (15) requires pull-down on boot, hence I had to remove the cable for every boot, and then reconnect.
+I later found out that the workaround is to simply place a pull-down resistor: I inserted a resistor in parallel between this pin and the gnd.
+![](https://github.com/ruimmpires/IoTMaker-school/blob/master/IMG_20200122_000813.jpg)
+![](https://github.com/ruimmpires/IoTMaker-school/blob/master/IMG_20200121_235539.jpg)
