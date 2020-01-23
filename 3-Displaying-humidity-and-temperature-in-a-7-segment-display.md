@@ -20,6 +20,7 @@ http://osoyoo.com/2017/05/21/nodemcu-lesson-14-4-digit-7-segment-led-display-mqt
 http://www.esp8266learning.com/tm1637-7-segment-display-example.php
 https://yoursunny.com/t/2018/HTU21D-TM1637/
 
+
 ## How I did it
 ### with the basic 7 segment display
 https://github.com/ruimmpires/IoTMaker-school/blob/master/Hum_Temp_Display_v1.ino
@@ -37,6 +38,7 @@ I've installed the library in Arduino and there is some info here https://github
 After some head-banging I noticed that the file in https://github.com/Seeed-Studio/Grove_4Digital_Display/blob/master/TM1637.h is not the same that got installed in my laptop at https://github.com/Seeed-Studio/Grove_4Digital_Display/blob/master/TM1637.h
 I've copied the files from git and the examples compiled. However not yet working.
 Is it because of the 5V requirement or am I using the wrong ports?
+Some guidance here http://wiki.seeedstudio.com/Grove-4-Digit_Display/
 
 
 
