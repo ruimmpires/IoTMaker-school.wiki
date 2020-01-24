@@ -44,11 +44,13 @@ For testing purposes, I've created a simple code, however nothing works.
 Some pictures of this simple setup:
 ![](https://github.com/ruimmpires/IoTMaker-school/blob/master/IMG_20200124_000332.jpg)
 ![](https://github.com/ruimmpires/IoTMaker-school/blob/master/IMG_20200124_000454.jpg)
-Testing code
-`//#include </home/rpires/Arduino/libraries/Grove_4Digital_Display-master/TM1637.h>`
+
+**Testing code:**
+
 `#include <TM1637.h>`
  
 `const int CLK = 5; //Set the CLK pin connection to the display`
+
 `const int DIO = 4; //Set the DIO pin connection to the display`
  
 `int numCounter = 0;`
@@ -56,9 +58,12 @@ Testing code
 `TM1637 tm1637(CLK,DIO); //set up the 4-Digit Display.`
  
 `void setup()`
-`{`
- `tm1637.set(0x0a); //set the diplay to maximum brightness`
-`}`
+
+`{
+
+ tm1637.set(0x0a); //set the diplay to maximum brightness
+
+}`
  
  
 `void loop()`
