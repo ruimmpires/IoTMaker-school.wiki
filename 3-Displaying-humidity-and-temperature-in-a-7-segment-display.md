@@ -59,25 +59,25 @@ Some pictures of this simple setup:
  
 `void setup()`
 
-`{
+`{`
 
- tm1637.set(0x0a); //set the diplay to maximum brightness
+ `tm1637.set(0x0a); //set the diplay to maximum brightness`
 
-}`
+`}`
  
  
 `void loop()`
+
 `{`
+
  `for(numCounter = 0; numCounter < 1000; numCounter++) //Iterate numCounter`
+
  `{`
+
  `tm1637.displayNum(numCounter); //Display the numCounter value;`
+
  `delay(1000);`
+
  `}`
+
 `}`
-
-
-
-
-
-
-
