@@ -33,13 +33,17 @@ I later found out that the workaround is to simply place a pull-down resistor: I
 ![](https://github.com/ruimmpires/IoTMaker-school/blob/master/IMG_20200121_235539.jpg)
 
 ### with the "digital" 7 segment display, the TM1637
-The kit refers to the TM1637.h but it took me a lot of time as all the exampled didn't work correctly.
+The kit refers to the TM1637.h but it took me a lot of time as all the examples didn't work correctly.
+
 I've installed the library in Arduino and there is some info here https://github.com/Seeed-Studio/Grove_4Digital_Display
-After some head-banging I noticed that the file in https://github.com/Seeed-Studio/Grove_4Digital_Display/blob/master/TM1637.h is not the same that got installed in my laptop at https://github.com/Seeed-Studio/Grove_4Digital_Display/blob/master/TM1637.h
+
+After some head-banging I noticed that the file in https://github.com/Seeed-Studio/Grove_4Digital_Display/blob/master/TM1637.h is not the same that got locally installed in my laptop using Arduino IDE.
+
 I've copied the files from git and the examples finally compiled. However not yet working.
 Is it because of the 5V requirement or am I using the wrong ports?
 Some guidance here http://wiki.seeedstudio.com/Grove-4-Digit_Display/
 I am using ports D1 (GPIO5) for CLK and D2 (CPIO4) for DIO.
+
 For testing purposes, I've created a simple code, however nothing works.
 Some pictures of this simple setup:
 ![](https://github.com/ruimmpires/IoTMaker-school/blob/master/IMG_20200124_000332.jpg)
