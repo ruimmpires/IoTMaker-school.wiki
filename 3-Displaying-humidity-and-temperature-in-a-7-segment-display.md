@@ -32,6 +32,10 @@ I later found out that the workaround is to simply place a pull-down resistor: I
 ![](https://github.com/ruimmpires/IoTMaker-school/blob/master/IMG_20200122_000813.jpg)
 ![](https://github.com/ruimmpires/IoTMaker-school/blob/master/IMG_20200121_235539.jpg)
 
+Another improvement came after looking for a library which is the SevSeg, and a nice example here https://steve.fi/hardware/seven-segment-display/.
+
+The code is here https://github.com/ruimmpires/IoTMaker-school/blob/master/7seg_display_with_lib_with_MQTT_watertemp_with_dec_point.ino
+
 ### with the "digital" 7 segment display, the TM1637
 The kit refers to the TM1637.h but it took me a lot of time as all the examples didn't work correctly.
 
