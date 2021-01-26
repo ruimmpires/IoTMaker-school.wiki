@@ -29,6 +29,7 @@ I will report for now in VA, estimating the potential to be 230. This will be la
 
 # 3 - Send to MQTT
 USed some old examples, and collecting for now in my mobile in the app MQTT Dash.
+Code here: **power_meter_v0.ino**
 
 # 4 - Log data
 I am already doing that for other data, so hopefully not to difficult.
