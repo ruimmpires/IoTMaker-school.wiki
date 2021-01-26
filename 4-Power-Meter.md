@@ -6,13 +6,13 @@ The objective is to measure power, power factor and display in a web page.
 
 `#include <ESP8266WiFi.h>`\
 `#include "EmonLib.h"                   // Include Emon Library`\
-`EnergyMonitor emon1;                   // Create an instance`\
+`EnergyMonitor emon1;                   // Create an instance`
 
 `void setup()`\
 `{  `\
   `Serial.begin(9600);`\
   `emon1.current(A0, 111.1);             // Current: input pin, calibration.`\
-`}`\
+`}`
 
 `void loop()`\
 `{`\
@@ -20,4 +20,4 @@ The objective is to measure power, power factor and display in a web page.
   `Serial.print(Irms*230.0);	       // Apparent power`\
   `Serial.print(" ");`\
   `Serial.println(Irms);		       // Irms`\
-`}`\
+`}`
