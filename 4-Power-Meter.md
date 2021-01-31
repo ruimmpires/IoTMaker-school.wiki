@@ -25,7 +25,11 @@ The objective is to measure power, power factor and display in a web page.
 # 2 - Calibrate
 The code indeed proposes a parameter for that.\
 I used the [PZEM-022](https://www.banggood.com/PZEM-022-Open-and-Close-CT-100A-AC-Digital-Display-Power-Monitor-Meter-Voltmeter-Ammeter-Frequency-p-1356031.html) that I already have in my mains.\
-I will report for now in VA, estimating the potential to be 230. This will be later measured as well as the Power Factor.
+I will report for now in VA, estimating the potential to be 230. This is the apparent power.\
+I will later measure the potential and the Power Factor.\
+So, i changed the line in the code to:\
+`emon1.current(A0, 97);             // Current: input pin, calibration.`
+
 
 # 3 - Send to MQTT
 USed some old examples, and collecting for now in my mobile in the app MQTT Dash.
